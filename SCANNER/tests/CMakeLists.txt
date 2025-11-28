@@ -1,0 +1,8 @@
+include(GoogleTest)
+
+add_subdirectory(file_format_classifier)
+add_subdirectory(file_sig_generator)
+add_subdirectory(file_sig_database)
+add_subdirectory(file_scanner)
+add_subdirectory(malware_classifier)
+add_subdirectory(pe_parser)
